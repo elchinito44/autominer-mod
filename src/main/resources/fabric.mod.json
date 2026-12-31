@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "autominer",
+  "version": "1.0.0",
+  "name": "Auto Miner",
+  "description": "Mina automaticamente un area marcada con una azada de oro.",
+  "environment": "*",
+  "entrypoints": { "main": ["com.ejemplo.autominer.AutoMiner"] },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
