@@ -147,7 +147,7 @@ public class AutoMiner implements ModInitializer {
         for (ItemStack drop : drops) {
             player.getInventory().add(drop);
             if (!drop.isEmpty()) {
-                player.drop(drop, false);   // inventario lleno
+                                Block.popResource(level, player.blockPosition(), drop);   // inventario lleno
             }
         }
         return true;
